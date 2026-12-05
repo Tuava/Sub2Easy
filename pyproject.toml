@@ -17,7 +17,7 @@ classifiers = [
   "Topic :: System :: Systems Administration",
 ]
 dependencies = [
-  "cryptography>=45,<51",
+  "cryptography>=45,<52",
   "fastapi>=0.115,<1",
   "httpx>=0.28,<1",
   "uvicorn>=0.34,<1",
